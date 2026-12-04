@@ -42,6 +42,25 @@ footer .mcd-view-count{margin:0}
 <style id="mcd-press-archive-styles">
 .mcd-press-archive{margin:1rem 0;border:1px solid #d5e4ec;border-radius:12px;padding:14px;background:#f8fbfc}.mcd-press-archive>summary{cursor:pointer;color:#153a55;font-size:1.04rem;font-weight:700;line-height:1.5}.mcd-press-archive>summary span{font-size:.85rem;font-weight:500;color:#405467}.mcd-press-archive>summary:focus-visible{outline:2px solid #2187b5;outline-offset:4px}.mcd-press-archive .mcd-press-grid{margin-top:16px}
 </style>
+<style id="mcd-fraldas-styles">
+#fraldas-incontinencia { scroll-margin-top: 6rem; color: #172f49; }
+#fraldas-incontinencia .fraldas-header { padding: clamp(1.25rem, 3vw, 2rem); background: #eaf5fa; border-radius: 1rem; border-top: 5px solid #0075a7; }
+#fraldas-incontinencia .fraldas-header h3 { margin: 0 0 .5rem; font-size: clamp(1.6rem, 3vw, 2.45rem); line-height: 1.15; }
+#fraldas-incontinencia .fraldas-header p { margin: 0; max-width: 62ch; }
+#fraldas-incontinencia .fraldas-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 23rem); gap: 1.5rem; align-items: start; margin-top: 1.5rem; }
+#fraldas-incontinencia .fraldas-options { display: grid; gap: 1rem; }
+#fraldas-incontinencia .fraldas-card, #fraldas-incontinencia .fraldas-sources { padding: clamp(1rem, 2.5vw, 1.5rem); border: 1px solid #cbdbe3; border-top: 4px solid #0075a7; border-radius: .85rem; background: #fff; }
+#fraldas-incontinencia .fraldas-card-social { border-top-color: #42812c; }
+#fraldas-incontinencia .fraldas-card h4, #fraldas-incontinencia .fraldas-sources h4 { margin: 0 0 .65rem; font-size: 1.25rem; }
+#fraldas-incontinencia .fraldas-card ol, #fraldas-incontinencia .fraldas-sources ul { padding-inline-start: 1.4rem; margin-bottom: 0; }
+#fraldas-incontinencia li + li { margin-top: .65rem; }
+#fraldas-incontinencia a { color: #075780; text-decoration: underline; text-underline-offset: .17em; }
+#fraldas-incontinencia a:focus-visible { outline: 2px solid #075780; outline-offset: 3px; }
+#fraldas-incontinencia .fraldas-poster { margin: 0 auto; width: 100%; max-width: 28rem; text-align: center; }
+#fraldas-incontinencia .fraldas-poster img { display: block; width: 100%; height: auto; margin: 0 0 .75rem; border: 1px solid #cbdbe3; border-radius: .85rem; }
+#fraldas-incontinencia .fraldas-sources { margin-top: 1.5rem; border-top-color: #be427e; }
+@media (max-width: 840px) { #fraldas-incontinencia .fraldas-layout { grid-template-columns: minmax(0, 1fr); } }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -1345,8 +1364,13 @@ as isenções de entidades coletivas seguem critérios próprios.</p>
 </div>
 <div class="law-panel" id="panel-fraldas-incontinencia" role="tabpanel" aria-labelledby="tab-fraldas-incontinencia" hidden>
 <article class="mcd-credit-guide" id="fraldas-incontinencia" aria-labelledby="fraldas-incontinencia-titulo">
+<header class="fraldas-header">
 <h3 id="fraldas-incontinencia-titulo">Fraldas por incontinência: como pedir apoio</h3>
 <p>Saiba onde pedir fraldas por incontinência, quais são as condições e quanto pode pagar cada entidade.</p>
+</header>
+<div class="fraldas-layout">
+<div class="fraldas-options">
+<section class="fraldas-card">
 <h4>Serviço Nacional de Saúde (SNS)</h4>
 <p><strong>Fornecimento direto e gratuito.</strong> É necessária prescrição médica, Atestado Médico de Incapacidade Multiuso com incapacidade igual ou superior a 60% e insuficiência económica reconhecida. A circular propõe quatro fraldas por dia, ajustáveis até seis, conforme a condição clínica.</p>
 <ol>
@@ -1354,6 +1378,8 @@ as isenções de entidades coletivas seguem critérios próprios.</p>
 <li>Apresente o atestado e confirme com a Unidade Local de Saúde como comprovar a insuficiência económica.</li>
 <li>Confirme o local de levantamento. A circular prevê que o fornecimento seja feito tão perto da residência quanto possível.</li>
 </ol>
+</section>
+<section class="fraldas-card fraldas-card-social">
 <h4>Segurança Social — Sistema de Atribuição de Produtos de Apoio (SAPA)</h4>
 <p><strong>Financiamento até 100% do custo, sujeito a aprovação e à verba disponível.</strong> Na lista homologada, a Segurança Social figura como entidade financiadora para os produtos absorventes descartáveis com fixação (código ISO 09 30 21). Se houver comparticipação de um subsistema de saúde ou de uma seguradora, o financiamento pode cobrir a diferença até ao custo total.</p>
 <ol>
@@ -1361,6 +1387,16 @@ as isenções de entidades coletivas seguem critérios próprios.</p>
 <li>Com a ficha de prescrição emitida, confirme com o centro como instruir e entregar o pedido e quais os documentos exigidos. Consulte o <a href="https://sisscontent.seg-social.pt/documents/10152/12207936/N63_Sistema_Atribuicao_Produtos_Apoio_SAPA/ac2d7eac-1a73-4078-8a4c-31b37bc0c5a7">Guia Prático do SAPA da Segurança Social (PDF)</a>.</li>
 <li>Aguarde a decisão sobre o financiamento antes de comprar.</li>
 </ol>
+</section>
+</div>
+<figure class="fraldas-poster">
+<a href="cartaz-fraldas-incontinencia-mcd.webp">
+<img src="cartaz-fraldas-incontinencia-mcd.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Cartaz do MCD sobre como pedir fraldas por incontinência pelo SNS e pela Segurança Social. Abrir cartaz em tamanho integral.">
+</a>
+<figcaption><a href="cartaz-fraldas-incontinencia-mcd.webp" download>Descarregar o cartaz</a></figcaption>
+</figure>
+</div>
+<section class="fraldas-sources">
 <h4>Legislação e normas oficiais</h4>
 <ul>
 <li><a href="https://www.spms.min-saude.pt/wp-content/uploads/2025/02/Circular-Normativa-Conjunta-N.5_ACSS_DGS_SPMS-Novo-modelo-aquisicao-de-produtos-de-apoio-usados-no-corpo-para-absorcao-de-urina-e-fezes.pdf">Circular Normativa Conjunta n.º 5/2025 (SPMS, PDF)</a> — Regras de fornecimento gratuito pelo SNS, ao abrigo do Despacho n.º 214/2024/SEGS, de 3 de outubro, identificado na circular.</li>
@@ -1371,6 +1407,7 @@ as isenções de entidades coletivas seguem critérios próprios.</p>
 <li><a href="https://diariodarepublica.pt/dr/detalhe/despacho/7225-2015-67646389">Despacho n.º 7225/2015, de 1 de julho</a> — Procedimentos gerais de atribuição de produtos de apoio.</li>
 <li><a href="https://diariodarepublica.pt/dr/detalhe/portaria/78-2015-66773612">Portaria n.º 78/2015, de 17 de março</a> — Modelo da ficha de prescrição dos produtos de apoio.</li>
 </ul>
+</section>
 </article>
 </div>
 <p class="note">Informação de caráter geral, não substitui aconselhamento jurídico. A legislação pode ser alterada; confirme sempre a versão consolidada e as condições atuais junto das entidades oficiais. Os links para pesquisa do Diário da República permitem localizar o diploma quando não está disponível um endereço estável confirmado para a versão consolidada ou PDF.</p>
