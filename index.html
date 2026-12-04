@@ -47,8 +47,8 @@ footer .mcd-view-count{margin:0}
 #fraldas-incontinencia .fraldas-header { padding: clamp(1.25rem, 3vw, 2rem); background: #eaf5fa; border-radius: 1rem; border-top: 5px solid #0075a7; }
 #fraldas-incontinencia .fraldas-header h3 { margin: 0 0 .5rem; font-size: clamp(1.6rem, 3vw, 2.45rem); line-height: 1.15; }
 #fraldas-incontinencia .fraldas-header p { margin: 0; max-width: 62ch; }
-#fraldas-incontinencia .fraldas-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 23rem); gap: 1.5rem; align-items: start; margin-top: 1.5rem; }
-#fraldas-incontinencia .fraldas-options { display: grid; gap: 1rem; }
+#fraldas-incontinencia .fraldas-layout { display: grid; gap: 1.75rem; margin-top: 1.5rem; }
+#fraldas-incontinencia .fraldas-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 #fraldas-incontinencia .fraldas-card, #fraldas-incontinencia .fraldas-sources { padding: clamp(1rem, 2.5vw, 1.5rem); border: 1px solid #cbdbe3; border-top: 4px solid #0075a7; border-radius: .85rem; background: #fff; }
 #fraldas-incontinencia .fraldas-card-social { border-top-color: #42812c; }
 #fraldas-incontinencia .fraldas-card h4, #fraldas-incontinencia .fraldas-sources h4 { margin: 0 0 .65rem; font-size: 1.25rem; }
@@ -56,10 +56,10 @@ footer .mcd-view-count{margin:0}
 #fraldas-incontinencia li + li { margin-top: .65rem; }
 #fraldas-incontinencia a { color: #075780; text-decoration: underline; text-underline-offset: .17em; }
 #fraldas-incontinencia a:focus-visible { outline: 2px solid #075780; outline-offset: 3px; }
-#fraldas-incontinencia .fraldas-poster { margin: 0 auto; width: 100%; max-width: 28rem; text-align: center; }
+#fraldas-incontinencia .fraldas-poster { margin: 0 auto; width: 100%; max-width: 56rem; text-align: center; }
 #fraldas-incontinencia .fraldas-poster img { display: block; width: 100%; height: auto; margin: 0 0 .75rem; border: 1px solid #cbdbe3; border-radius: .85rem; }
 #fraldas-incontinencia .fraldas-sources { margin-top: 1.5rem; border-top-color: #be427e; }
-@media (max-width: 840px) { #fraldas-incontinencia .fraldas-layout { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 840px) { #fraldas-incontinencia .fraldas-options { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -1369,6 +1369,12 @@ as isenções de entidades coletivas seguem critérios próprios.</p>
 <p>Saiba onde pedir fraldas por incontinência, quais são as condições e quanto pode pagar cada entidade.</p>
 </header>
 <div class="fraldas-layout">
+<figure class="fraldas-poster">
+<a href="cartaz-fraldas-incontinencia-mcd.webp">
+<img src="cartaz-fraldas-incontinencia-mcd.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Cartaz do MCD sobre como pedir fraldas por incontinência pelo SNS e pela Segurança Social. Abrir cartaz em tamanho integral.">
+</a>
+<figcaption><a href="cartaz-fraldas-incontinencia-mcd.webp" download>Descarregar o cartaz</a></figcaption>
+</figure>
 <div class="fraldas-options">
 <section class="fraldas-card">
 <h4>Serviço Nacional de Saúde (SNS)</h4>
@@ -1389,12 +1395,6 @@ as isenções de entidades coletivas seguem critérios próprios.</p>
 </ol>
 </section>
 </div>
-<figure class="fraldas-poster">
-<a href="cartaz-fraldas-incontinencia-mcd.webp">
-<img src="cartaz-fraldas-incontinencia-mcd.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Cartaz do MCD sobre como pedir fraldas por incontinência pelo SNS e pela Segurança Social. Abrir cartaz em tamanho integral.">
-</a>
-<figcaption><a href="cartaz-fraldas-incontinencia-mcd.webp" download>Descarregar o cartaz</a></figcaption>
-</figure>
 </div>
 <section class="fraldas-sources">
 <h4>Legislação e normas oficiais</h4>
