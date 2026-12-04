@@ -42,25 +42,6 @@ footer .mcd-view-count{margin:0}
 <style id="mcd-press-archive-styles">
 .mcd-press-archive{margin:1rem 0;border:1px solid #d5e4ec;border-radius:12px;padding:14px;background:#f8fbfc}.mcd-press-archive>summary{cursor:pointer;color:#153a55;font-size:1.04rem;font-weight:700;line-height:1.5}.mcd-press-archive>summary span{font-size:.85rem;font-weight:500;color:#405467}.mcd-press-archive>summary:focus-visible{outline:2px solid #2187b5;outline-offset:4px}.mcd-press-archive .mcd-press-grid{margin-top:16px}
 </style>
-<style id="mcd-fraldas-styles">
-#fraldas-incontinencia { scroll-margin-top: 6rem; color: #172f49; }
-#fraldas-incontinencia .fraldas-header { padding: clamp(1.25rem, 3vw, 2rem); background: #eaf5fa; border-radius: 1rem; border-top: 5px solid #0075a7; }
-#fraldas-incontinencia .fraldas-header h3 { margin: 0 0 .5rem; font-size: clamp(1.6rem, 3vw, 2.45rem); line-height: 1.15; }
-#fraldas-incontinencia .fraldas-header p { margin: 0; max-width: 62ch; }
-#fraldas-incontinencia .fraldas-layout { display: grid; gap: 1.75rem; margin-top: 1.5rem; }
-#fraldas-incontinencia .fraldas-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-#fraldas-incontinencia .fraldas-card, #fraldas-incontinencia .fraldas-sources { padding: clamp(1rem, 2.5vw, 1.5rem); border: 1px solid #cbdbe3; border-top: 4px solid #0075a7; border-radius: .85rem; background: #fff; }
-#fraldas-incontinencia .fraldas-card-social { border-top-color: #42812c; }
-#fraldas-incontinencia .fraldas-card h4, #fraldas-incontinencia .fraldas-sources h4 { margin: 0 0 .65rem; font-size: 1.25rem; }
-#fraldas-incontinencia .fraldas-card ol, #fraldas-incontinencia .fraldas-sources ul { padding-inline-start: 1.4rem; margin-bottom: 0; }
-#fraldas-incontinencia li + li { margin-top: .65rem; }
-#fraldas-incontinencia a { color: #075780; text-decoration: underline; text-underline-offset: .17em; }
-#fraldas-incontinencia a:focus-visible { outline: 2px solid #075780; outline-offset: 3px; }
-#fraldas-incontinencia .fraldas-poster { margin: 0 auto; width: 100%; max-width: 56rem; text-align: center; }
-#fraldas-incontinencia .fraldas-poster img { display: block; width: 100%; height: auto; margin: 0 0 .75rem; border: 1px solid #cbdbe3; border-radius: .85rem; }
-#fraldas-incontinencia .fraldas-sources { margin-top: 1.5rem; border-top-color: #be427e; }
-@media (max-width: 840px) { #fraldas-incontinencia .fraldas-options { grid-template-columns: minmax(0, 1fr); } }
-</style>
 </head>
 <body>
 <header class="site-header">
@@ -1363,20 +1344,10 @@ as isenções de entidades coletivas seguem critérios próprios.</p>
 </article>
 </div>
 <div class="law-panel" id="panel-fraldas-incontinencia" role="tabpanel" aria-labelledby="tab-fraldas-incontinencia" hidden>
-<article class="mcd-credit-guide" id="fraldas-incontinencia" aria-labelledby="fraldas-incontinencia-titulo">
-<header class="fraldas-header">
+<div id="fraldas-incontinencia">
 <h3 id="fraldas-incontinencia-titulo">Fraldas por incontinência: como pedir apoio</h3>
-<p>Saiba onde pedir fraldas por incontinência, quais são as condições e quanto pode pagar cada entidade.</p>
-</header>
-<div class="fraldas-layout">
-<figure class="fraldas-poster">
-<a href="cartaz-fraldas-incontinencia-mcd.webp">
-<img src="cartaz-fraldas-incontinencia-mcd.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Cartaz do MCD sobre como pedir fraldas por incontinência pelo SNS e pela Segurança Social. Abrir cartaz em tamanho integral.">
-</a>
-<figcaption><a href="cartaz-fraldas-incontinencia-mcd.webp" download>Descarregar o cartaz</a></figcaption>
-</figure>
-<div class="fraldas-options">
-<section class="fraldas-card">
+<p class="law-intro">Saiba onde pedir fraldas por incontinência, quais são as condições e quanto pode pagar cada entidade.</p>
+<div class="mcd-guide-feature">
 <h4>Serviço Nacional de Saúde (SNS)</h4>
 <p><strong>Fornecimento direto e gratuito.</strong> É necessária prescrição médica, Atestado Médico de Incapacidade Multiuso com incapacidade igual ou superior a 60% e insuficiência económica reconhecida. A circular propõe quatro fraldas por dia, ajustáveis até seis, conforme a condição clínica.</p>
 <ol>
@@ -1384,8 +1355,8 @@ as isenções de entidades coletivas seguem critérios próprios.</p>
 <li>Apresente o atestado e confirme com a Unidade Local de Saúde como comprovar a insuficiência económica.</li>
 <li>Confirme o local de levantamento. A circular prevê que o fornecimento seja feito tão perto da residência quanto possível.</li>
 </ol>
-</section>
-<section class="fraldas-card fraldas-card-social">
+</div>
+<div class="mcd-guide-feature">
 <h4>Segurança Social — Sistema de Atribuição de Produtos de Apoio (SAPA)</h4>
 <p><strong>Financiamento até 100% do custo, sujeito a aprovação e à verba disponível.</strong> Na lista homologada, a Segurança Social figura como entidade financiadora para os produtos absorventes descartáveis com fixação (código ISO 09 30 21). Se houver comparticipação de um subsistema de saúde ou de uma seguradora, o financiamento pode cobrir a diferença até ao custo total.</p>
 <ol>
@@ -1393,22 +1364,18 @@ as isenções de entidades coletivas seguem critérios próprios.</p>
 <li>Com a ficha de prescrição emitida, confirme com o centro como instruir e entregar o pedido e quais os documentos exigidos. Consulte o <a href="https://sisscontent.seg-social.pt/documents/10152/12207936/N63_Sistema_Atribuicao_Produtos_Apoio_SAPA/ac2d7eac-1a73-4078-8a4c-31b37bc0c5a7">Guia Prático do SAPA da Segurança Social (PDF)</a>.</li>
 <li>Aguarde a decisão sobre o financiamento antes de comprar.</li>
 </ol>
-</section>
 </div>
-</div>
-<section class="fraldas-sources">
 <h4>Legislação e normas oficiais</h4>
-<ul>
-<li><a href="https://www.spms.min-saude.pt/wp-content/uploads/2025/02/Circular-Normativa-Conjunta-N.5_ACSS_DGS_SPMS-Novo-modelo-aquisicao-de-produtos-de-apoio-usados-no-corpo-para-absorcao-de-urina-e-fezes.pdf">Circular Normativa Conjunta n.º 5/2025 (SPMS, PDF)</a> — Regras de fornecimento gratuito pelo SNS, ao abrigo do Despacho n.º 214/2024/SEGS, de 3 de outubro, identificado na circular.</li>
-<li><a href="https://www.dgs.pt/directrizes-da-dgs/normas-e-circulares-normativas/norma-n-0132016-de-28102016-pdf.aspx">Norma DGS n.º 013/2016 (PDF)</a> — Prescrição na retenção e incontinência, em crianças e adultos. Atualizada em 3 de março de 2017.</li>
-<li><a href="https://diariodarepublica.pt/dr/detalhe/lei/38-2004-480708">Lei n.º 38/2004, de 18 de agosto</a> — Bases gerais dos direitos das pessoas com deficiência.</li>
-<li><a href="https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-117557018">Decreto-Lei n.º 93/2009, de 16 de abril (versão consolidada)</a> — Regime do Sistema de Atribuição de Produtos de Apoio (SAPA).</li>
-<li><a href="https://diariodarepublica.pt/dr/detalhe/despacho/11077-2025-935881582">Despacho n.º 11077/2025, de 19 de setembro</a> — Lista homologada de produtos de apoio. Consulte o código 09 30 21 e as entidades financiadoras.</li>
-<li><a href="https://diariodarepublica.pt/dr/detalhe/despacho/7225-2015-67646389">Despacho n.º 7225/2015, de 1 de julho</a> — Procedimentos gerais de atribuição de produtos de apoio.</li>
-<li><a href="https://diariodarepublica.pt/dr/detalhe/portaria/78-2015-66773612">Portaria n.º 78/2015, de 17 de março</a> — Modelo da ficha de prescrição dos produtos de apoio.</li>
-</ul>
-</section>
-</article>
+<div class="law-list">
+<article class="law-item"><div><span class="tag">SNS</span><h5>Circular Normativa Conjunta n.º 5/2025 (SPMS, PDF)</h5><p>Regras de fornecimento gratuito pelo SNS, ao abrigo do Despacho n.º 214/2024/SEGS, de 3 de outubro, identificado na circular.</p></div><a class="law-link" href="https://www.spms.min-saude.pt/wp-content/uploads/2025/02/Circular-Normativa-Conjunta-N.5_ACSS_DGS_SPMS-Novo-modelo-aquisicao-de-produtos-de-apoio-usados-no-corpo-para-absorcao-de-urina-e-fezes.pdf" target="_blank" rel="noopener noreferrer" aria-label="Consultar Circular Normativa Conjunta n.º 5/2025 (SPMS, PDF)">Consultar fonte oficial ↗</a></article>
+<article class="law-item"><div><span class="tag">SNS</span><h5>Norma DGS n.º 013/2016 (PDF)</h5><p>Prescrição na retenção e incontinência, em crianças e adultos. Atualizada em 3 de março de 2017.</p></div><a class="law-link" href="https://www.dgs.pt/directrizes-da-dgs/normas-e-circulares-normativas/norma-n-0132016-de-28102016-pdf.aspx" target="_blank" rel="noopener noreferrer" aria-label="Consultar Norma DGS n.º 013/2016 (PDF)">Consultar fonte oficial ↗</a></article>
+<article class="law-item"><div><span class="tag">Direitos das pessoas com deficiência</span><h5>Lei n.º 38/2004, de 18 de agosto</h5><p>Bases gerais dos direitos das pessoas com deficiência.</p></div><a class="law-link" href="https://diariodarepublica.pt/dr/detalhe/lei/38-2004-480708" target="_blank" rel="noopener noreferrer" aria-label="Consultar Lei n.º 38/2004, de 18 de agosto">Consultar fonte oficial ↗</a></article>
+<article class="law-item"><div><span class="tag">SAPA</span><h5>Decreto-Lei n.º 93/2009, de 16 de abril (versão consolidada)</h5><p>Regime do Sistema de Atribuição de Produtos de Apoio (SAPA).</p></div><a class="law-link" href="https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-117557018" target="_blank" rel="noopener noreferrer" aria-label="Consultar Decreto-Lei n.º 93/2009, de 16 de abril (versão consolidada)">Consultar fonte oficial ↗</a></article>
+<article class="law-item"><div><span class="tag">SAPA</span><h5>Despacho n.º 11077/2025, de 19 de setembro</h5><p>Lista homologada de produtos de apoio. Consulte o código 09 30 21 e as entidades financiadoras.</p></div><a class="law-link" href="https://diariodarepublica.pt/dr/detalhe/despacho/11077-2025-935881582" target="_blank" rel="noopener noreferrer" aria-label="Consultar Despacho n.º 11077/2025, de 19 de setembro">Consultar fonte oficial ↗</a></article>
+<article class="law-item"><div><span class="tag">SAPA</span><h5>Despacho n.º 7225/2015, de 1 de julho</h5><p>Procedimentos gerais de atribuição de produtos de apoio.</p></div><a class="law-link" href="https://diariodarepublica.pt/dr/detalhe/despacho/7225-2015-67646389" target="_blank" rel="noopener noreferrer" aria-label="Consultar Despacho n.º 7225/2015, de 1 de julho">Consultar fonte oficial ↗</a></article>
+<article class="law-item"><div><span class="tag">SAPA</span><h5>Portaria n.º 78/2015, de 17 de março</h5><p>Modelo da ficha de prescrição dos produtos de apoio.</p></div><a class="law-link" href="https://diariodarepublica.pt/dr/detalhe/portaria/78-2015-66773612" target="_blank" rel="noopener noreferrer" aria-label="Consultar Portaria n.º 78/2015, de 17 de março">Consultar fonte oficial ↗</a></article>
+</div>
+</div>
 </div>
 <p class="note">Informação de caráter geral, não substitui aconselhamento jurídico. A legislação pode ser alterada; confirme sempre a versão consolidada e as condições atuais junto das entidades oficiais. Os links para pesquisa do Diário da República permitem localizar o diploma quando não está disponível um endereço estável confirmado para a versão consolidada ou PDF.</p>
 <script>
